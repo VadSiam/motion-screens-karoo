@@ -1,0 +1,13 @@
+{
+  "label": "Motion Screens",
+  "packageName": "com.hunterkom.motionscreens",
+  "latestApkUrl": "https://github.com/VadSiam/motion-screens-karoo/releases/latest/download/motion-screens.apk",
+  "latestVersion": "0.1.0",
+  "latestVersionCode": 1,
+  "developer": "Evil Cyclist",
+  "description": "Full-page data screens that move once a second. First screen: Xmas Delivery, a reindeer on a cargo bike with your speed and ride time.",
+  "releaseNotes": "First test build: Xmas Delivery.",
+  "tags": [
+    "entertainment"
+  ]
+}

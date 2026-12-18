@@ -1,0 +1,20 @@
+# Pushing a tag like v0.1.0 publishes the files in release/ as a GitHub release.
+# The install link always points at the newest one: releases/latest/download/motion-screens.apk
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish release/ as a GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" release/motion-screens.apk release/manifest.json \
+            --title "Motion Screens $GITHUB_REF_NAME" \
+            --notes-file release/NOTES.md
