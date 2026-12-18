@@ -15,6 +15,8 @@ You need the Hammerhead Companion app on your phone and your Karoo on Wi-Fi.
 3. On the Karoo, tap **Install**.
 4. Restart the Karoo, then add the **Xmas Delivery** field to a page with one field.
 
+Step by step, with what to check afterwards: https://screens.hunter-kom.com/karoo
+
 More screens and help: https://screens.hunter-kom.com · support@hunter-kom.com
 
 ---
